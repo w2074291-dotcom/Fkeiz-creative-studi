@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d1c"><title>CreateAI — Make apps and games with AI</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">✦</span><span>CreateAI</span></div><span class="tag">AI CREATOR</span></header>
+<main>
+<section class="hero"><div class="eyebrow">YOUR IDEA. BUILT WITH AI.</div><h1>What will you<br><span>create today?</span></h1><p>Describe your idea and let AI turn it into a practical project plan and starter prototype.</p></section>
+<section class="panel">
+  <div class="kind-switch" role="group" aria-label="Project type">
+    <button class="kind active" data-kind="app" type="button">▣ &nbsp; Make an app</button>
+    <button class="kind" data-kind="game" type="button">🎮 &nbsp; Make a game</button>
+  </div>
+  <label for="idea">Describe your idea</label>
+  <textarea id="idea" rows="5" placeholder="Example: A football game with teams, a stadium, a scoreboard and a tournament mode..."></textarea>
+  <div class="examples"><span>Try:</span><button type="button" data-example="A personal budget tracker with expenses, savings goals and charts">Budget app</button><button type="button" data-example="A 2D platform game with a hero, coins, enemies and three levels">Platform game</button></div>
+  <button id="generate" class="primary" type="button"><span>✦</span> Generate my project <span class="arrow">→</span></button>
+  <p class="fine">Your project idea is sent to the configured AI service when you generate.</p>
+</section>
+<section id="result" class="result hidden" aria-live="polite"></section>
+<section class="features"><h2>Your creative workspace</h2><div class="feature-grid">
+<div class="feature"><b>✦ AI builder</b><small>Turn plain-language ideas into build plans.</small></div>
+<div class="feature"><b>◫ Project library</b><small>Keep generated project notes on this device.</small></div>
+<div class="feature"><b>▶ Preview-ready</b><small>Get starter code and next steps.</small></div>
+<div class="feature"><b>↗ Export path</b><small>Prepare projects for a future build pipeline.</small></div>
+</div></section>
+</main>
+<footer>CREATEAI <span>•</span> YOUR IDEAS START HERE</footer>
+<script src="/app.js"></script>
+</body></html>
